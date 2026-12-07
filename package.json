@@ -7,6 +7,24 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint . --max-warnings 0",
+    "test": "npm run test:controller && npm run test:snapshot && npm run test:batch",
+    "test:controller": "node scripts/verify-controller.mjs",
+    "test:snapshot": "node scripts/verify-snapshot.mjs",
+    "test:batch": "node scripts/verify-batch-runner.mjs",
+    "test:batch:smoke": "node scripts/smoke-batch-runner.mjs",
+    "experiment": "node scripts/experiment-cli.mjs",
+    "experiment:batch": "node scripts/experiment-cli.mjs batch",
+    "dataset:v1:manifest": "node scripts/generate-dataset-v1-manifest.mjs",
+    "dataset:v1:validate-manifest": "node scripts/validate-dataset-v1-manifest.mjs",
+    "dataset:v1:preflight": "node scripts/run-dataset-v1.mjs --manifest experiments/dataset-v1/generated/dataset-v1-preflight-manifest.json --output experiments/dataset-v1/generated/preflight-output --workers 4 --allow-dirty --force",
+    "dataset:v1:equivalence": "node scripts/verify-dataset-parallel-equivalence.mjs",
+    "dataset:v1:dynamic-lag-test": "node scripts/verify-dataset-dynamic-lag.mjs",
+    "dataset:v1:resume-test": "node scripts/verify-dataset-v1-resume.mjs",
+    "dataset:v1:collect": "node scripts/run-dataset-v1.mjs",
+    "dataset:v1:verify": "node scripts/verify-dataset-v1.mjs",
+    "dataset:v1:benchmark": "node scripts/benchmark-dataset-v1.mjs",
+    "validate:controller": "node scripts/validate-local-controller.mjs",
+    "validate:geometry": "node scripts/validate-metrics-obstacles.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -14,16 +32,16 @@
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "@eslint/js": "^9.13.0",
+    "@vitejs/plugin-react": "^5.1.4",
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
-    "@vitejs/plugin-react": "^5.1.4",
     "eslint": "^9.13.0",
+    "@eslint/js": "^9.13.0",
+    "typescript-eslint": "^8.11.0",
     "eslint-plugin-react-hooks": "^5.0.0",
     "eslint-plugin-react-refresh": "^0.4.14",
     "globals": "^15.11.0",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.11.0",
     "vite": "^8.3.0"
   }
 }

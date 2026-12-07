@@ -3,6 +3,7 @@ import { MetricsPanel } from './components/MetricsPanel';
 import { RightSidebar } from './components/RightSidebar';
 import { Sidebar } from './components/Sidebar';
 import { SimulationCanvas } from './components/SimulationCanvas';
+import { ExperimentsPage } from './experiments/components/ExperimentsPage';
 import { SwarmSimulation } from './simulation/SwarmSimulation';
 import {
   DEFAULT_PARAMETERS,
@@ -15,7 +16,7 @@ import {
 } from './types/simulation';
 import './styles.css';
 
-export default function App() {
+function SimulatorPage() {
   const simulationRef = useRef<SwarmSimulation | null>(null);
   if (!simulationRef.current) simulationRef.current = new SwarmSimulation(DEFAULT_PARAMETERS);
   const simulation = simulationRef.current;
@@ -141,5 +142,18 @@ export default function App() {
 
       <MetricsPanel metrics={metrics} />
     </main>
+  );
+}
+
+export default function App() {
+  const [workspace, setWorkspace] = useState<'simulation' | 'experiments'>('simulation');
+  return (
+    <div className="app-frame">
+      <nav className="app-mode-nav" aria-label="Workspace">
+        <button className={workspace === 'simulation' ? 'active' : ''} onClick={() => setWorkspace('simulation')}>SIMULATION</button>
+        <button className={workspace === 'experiments' ? 'active' : ''} onClick={() => setWorkspace('experiments')}>EXPERIMENTS</button>
+      </nav>
+      {workspace === 'simulation' ? <SimulatorPage /> : <ExperimentsPage />}
+    </div>
   );
 }

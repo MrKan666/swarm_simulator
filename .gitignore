@@ -1,6 +1,8 @@
 node_modules/
 dist/
 *.tsbuildinfo
+vite.config.js
+vite.config.d.ts
 .DS_Store
 *.log
 .idea/
@@ -8,3 +10,17 @@ dist/
 .env
 .env.*
 !.env.example
+
+# Generated experiment and dataset outputs
+results/
+artifacts/
+dataset_v1_output/
+dataset_v1_preflight_output/
+dataset_v1_validation/
+dataset_pipeline_smoke/
+dataset_pipeline_smoke_preflight/
+gate1a_analysis/
+batch_runner_validation/
+controller_validation/
+geometry_validation/
+experiments/dataset-v1/generated/preflight-output/

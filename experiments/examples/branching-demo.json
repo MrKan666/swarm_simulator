@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "batchId": "example-branching",
+  "outputDirectory": "../../results",
+  "description": "EXAMPLE ONLY — snapshot branching demonstration, not command optimisation.",
+  "run": {
+    "name": "Bottleneck branch example",
+    "scenario": {
+      "type": "straight-bottleneck",
+      "gapWidth": 4
+    },
+    "seed": 321,
+    "robotCount": 16,
+    "sharedCommand": 0.7,
+    "durationLimit": 8,
+    "responseLag": {
+      "enabled": true,
+      "nominalLag": 0.1,
+      "degradedLag": 0.5,
+      "affectedFraction": 0.25,
+      "subsetSeed": 77,
+      "changeTime": 2,
+      "recoveryTime": 6
+    },
+    "branching": {
+      "checkpointSeconds": 2,
+      "candidates": [0.1, 0.5, 1.0],
+      "horizonsSeconds": [1, 3]
+    }
+  }
+}

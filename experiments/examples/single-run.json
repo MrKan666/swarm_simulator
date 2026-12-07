@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "batchId": "example-single",
+  "outputDirectory": "../../results",
+  "description": "EXAMPLE ONLY — not a frozen research protocol.",
+  "run": {
+    "name": "Single open-field example",
+    "scenario": "builtin-open-field",
+    "seed": 123,
+    "robotCount": 16,
+    "sharedCommand": 0.37,
+    "durationLimit": 5,
+    "responseLag": {
+      "enabled": false,
+      "nominalLag": 0,
+      "degradedLag": 0,
+      "affectedFraction": 0,
+      "changeTime": 0
+    },
+    "snapshotAtSeconds": [2],
+    "saveTrajectories": false
+  }
+}

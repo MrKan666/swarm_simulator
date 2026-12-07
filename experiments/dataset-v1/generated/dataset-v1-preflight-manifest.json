@@ -1,0 +1,4473 @@
+{
+  "version": 1,
+  "datasetId": "dataset-v1",
+  "kind": "preflight",
+  "designSeed": 20261002,
+  "designHash": "690ffb78e00587eaee14f12a5b78174ec4b38b083aad9ca96857d4cfa64ac2e6",
+  "candidateCommands": [
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    1
+  ],
+  "horizonsSeconds": [
+    0.5,
+    1,
+    2,
+    3,
+    5
+  ],
+  "fixedTimeStep": 0.1,
+  "metricsSamplingHz": 10,
+  "requestedSourceEpisodes": 40,
+  "episodes": [
+    {
+      "sourceEpisodeId": "core_train-00001",
+      "suite": "core_train",
+      "split": "train",
+      "layoutId": "bottleneck-v1",
+      "width": 2,
+      "robotCount": 32,
+      "simulationSeed": 2596593274,
+      "lagSubsetSeed": 3507495384,
+      "commandScheduleSeed": 1879398736,
+      "timingSeed": 2780333014,
+      "parameterSamplingSeed": 1160435892,
+      "checkpointSelectionSeed": 1154168150,
+      "lagRegime": "onset",
+      "tau": 1.5,
+      "requestedAffectedFraction": 0.5,
+      "affectedCount": 16,
+      "realizedAffectedFraction": 0.5,
+      "onsetTime": 14,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "piecewise_random",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.65
+        },
+        {
+          "time": 3.5,
+          "u": 0.25
+        },
+        {
+          "time": 7,
+          "u": 0.85
+        },
+        {
+          "time": 10,
+          "u": 0.3
+        },
+        {
+          "time": 17.5,
+          "u": 0.5
+        },
+        {
+          "time": 21,
+          "u": 0.2
+        },
+        {
+          "time": 27.5,
+          "u": 0.55
+        },
+        {
+          "time": 33.5,
+          "u": 0.95
+        },
+        {
+          "time": 39.5,
+          "u": 0.2
+        },
+        {
+          "time": 42.5,
+          "u": 0.5
+        },
+        {
+          "time": 50.5,
+          "u": 0.8
+        },
+        {
+          "time": 53.5,
+          "u": 0.2
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 1154168150
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 6,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 12,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 14,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 15,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 17,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 18.5,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 26.5,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 40.5,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "core_train-00002",
+      "suite": "core_train",
+      "split": "train",
+      "layoutId": "bottleneck-v1",
+      "width": 2.5,
+      "robotCount": 16,
+      "simulationSeed": 1637225232,
+      "lagSubsetSeed": 4131787194,
+      "commandScheduleSeed": 235944668,
+      "timingSeed": 3896670342,
+      "parameterSamplingSeed": 1075692912,
+      "checkpointSelectionSeed": 764086435,
+      "lagRegime": "normal",
+      "tau": 0,
+      "requestedAffectedFraction": 0,
+      "affectedCount": 0,
+      "realizedAffectedFraction": 0,
+      "onsetTime": null,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "constant",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.15
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 764086435
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 11,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 17,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 24.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 26,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 30.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 33.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 38,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 41,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "core_train-00003",
+      "suite": "core_train",
+      "split": "train",
+      "layoutId": "bottleneck-v1",
+      "width": 3,
+      "robotCount": 32,
+      "simulationSeed": 3393226220,
+      "lagSubsetSeed": 3497525733,
+      "commandScheduleSeed": 2502071968,
+      "timingSeed": 3929059440,
+      "parameterSamplingSeed": 1917677313,
+      "checkpointSelectionSeed": 3830473470,
+      "lagRegime": "static",
+      "tau": 2,
+      "requestedAffectedFraction": 0.75,
+      "affectedCount": 24,
+      "realizedAffectedFraction": 0.75,
+      "onsetTime": 0,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "single_step",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.1
+        },
+        {
+          "time": 16,
+          "u": 0.95
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 3830473470
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 8,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 14,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 15,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 17,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 21.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 32,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 36.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 41,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "core_train-00004",
+      "suite": "core_train",
+      "split": "train",
+      "layoutId": "bottleneck-v1",
+      "width": 1.5,
+      "robotCount": 16,
+      "simulationSeed": 3579140480,
+      "lagSubsetSeed": 2522729604,
+      "commandScheduleSeed": 3433703191,
+      "timingSeed": 2028006751,
+      "parameterSamplingSeed": 2109451417,
+      "checkpointSelectionSeed": 1172341826,
+      "lagRegime": "onset_recovery",
+      "tau": 2.5,
+      "requestedAffectedFraction": 1,
+      "affectedCount": 16,
+      "realizedAffectedFraction": 1,
+      "onsetTime": 20,
+      "recoveryDuration": 15,
+      "recoveryTime": 35,
+      "commandHistoryFamily": "structured_multi_step",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.1
+        },
+        {
+          "time": 12,
+          "u": 0.95
+        },
+        {
+          "time": 24,
+          "u": 0.65
+        },
+        {
+          "time": 36,
+          "u": 0.8
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 1172341826
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 8,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 18,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 20,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 21,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 23,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 33,
+          "reason": "pre_recovery"
+        },
+        {
+          "time": 35,
+          "reason": "recovery"
+        },
+        {
+          "time": 36,
+          "reason": "post_recovery_1s"
+        },
+        {
+          "time": 38,
+          "reason": "post_recovery_3s"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 44,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "validation-00001",
+      "suite": "validation",
+      "split": "validation",
+      "layoutId": "bottleneck-v1",
+      "width": 3,
+      "robotCount": 32,
+      "simulationSeed": 2209969074,
+      "lagSubsetSeed": 4207491286,
+      "commandScheduleSeed": 4135366378,
+      "timingSeed": 718884699,
+      "parameterSamplingSeed": 2511093554,
+      "checkpointSelectionSeed": 2889916091,
+      "lagRegime": "onset",
+      "tau": 1,
+      "requestedAffectedFraction": 1,
+      "affectedCount": 32,
+      "realizedAffectedFraction": 1,
+      "onsetTime": 14,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "piecewise_random",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.4
+        },
+        {
+          "time": 7.5,
+          "u": 0.2
+        },
+        {
+          "time": 12,
+          "u": 0.8
+        },
+        {
+          "time": 20,
+          "u": 1
+        },
+        {
+          "time": 23,
+          "u": 0.45
+        },
+        {
+          "time": 29.5,
+          "u": 0.1
+        },
+        {
+          "time": 36.5,
+          "u": 0.25
+        },
+        {
+          "time": 44,
+          "u": 0.9
+        },
+        {
+          "time": 48.5,
+          "u": 0.65
+        },
+        {
+          "time": 56.5,
+          "u": 0.25
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 2889916091
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 8.5,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 12,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 14,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 15,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 17,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 35.5,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 43,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 49.5,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "validation-00002",
+      "suite": "validation",
+      "split": "validation",
+      "layoutId": "bottleneck-v1",
+      "width": 1.5,
+      "robotCount": 16,
+      "simulationSeed": 3003036228,
+      "lagSubsetSeed": 2478475730,
+      "commandScheduleSeed": 186633875,
+      "timingSeed": 1272064826,
+      "parameterSamplingSeed": 2679120209,
+      "checkpointSelectionSeed": 1641348766,
+      "lagRegime": "normal",
+      "tau": 0,
+      "requestedAffectedFraction": 0,
+      "affectedCount": 0,
+      "realizedAffectedFraction": 0,
+      "onsetTime": null,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "constant",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.15
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 1641348766
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 8,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 18.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 21.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 32,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 33.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 38,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 39.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 45.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "validation-00003",
+      "suite": "validation",
+      "split": "validation",
+      "layoutId": "bottleneck-v1",
+      "width": 2,
+      "robotCount": 32,
+      "simulationSeed": 3611392001,
+      "lagSubsetSeed": 4017214807,
+      "commandScheduleSeed": 2576995116,
+      "timingSeed": 1543525443,
+      "parameterSamplingSeed": 1588608839,
+      "checkpointSelectionSeed": 33595356,
+      "lagRegime": "static",
+      "tau": 1.5,
+      "requestedAffectedFraction": 0.25,
+      "affectedCount": 8,
+      "realizedAffectedFraction": 0.25,
+      "onsetTime": 0,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "single_step",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.15
+        },
+        {
+          "time": 22,
+          "u": 0.75
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 33595356
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 14,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 17,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 21,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 21.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 23,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 26,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 39.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 44,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "validation-00004",
+      "suite": "validation",
+      "split": "validation",
+      "layoutId": "bottleneck-v1",
+      "width": 2.5,
+      "robotCount": 16,
+      "simulationSeed": 3744814559,
+      "lagSubsetSeed": 591591984,
+      "commandScheduleSeed": 3521623669,
+      "timingSeed": 3280841461,
+      "parameterSamplingSeed": 2338122590,
+      "checkpointSelectionSeed": 3035384694,
+      "lagRegime": "onset_recovery",
+      "tau": 2,
+      "requestedAffectedFraction": 0.5,
+      "affectedCount": 8,
+      "realizedAffectedFraction": 0.5,
+      "onsetTime": 20,
+      "recoveryDuration": 10,
+      "recoveryTime": 30,
+      "commandHistoryFamily": "structured_multi_step",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.25
+        },
+        {
+          "time": 12,
+          "u": 0.85
+        },
+        {
+          "time": 24,
+          "u": 0.65
+        },
+        {
+          "time": 36,
+          "u": 0.8
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 3035384694
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 18,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 20,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 21,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 23,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 28,
+          "reason": "pre_recovery"
+        },
+        {
+          "time": 30,
+          "reason": "recovery"
+        },
+        {
+          "time": 31,
+          "reason": "post_recovery_1s"
+        },
+        {
+          "time": 33,
+          "reason": "post_recovery_3s"
+        },
+        {
+          "time": 33.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_iid-00001",
+      "suite": "test_iid",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 1.5,
+      "robotCount": 32,
+      "simulationSeed": 3916202653,
+      "lagSubsetSeed": 4048176102,
+      "commandScheduleSeed": 4043350185,
+      "timingSeed": 2844454763,
+      "parameterSamplingSeed": 4138452806,
+      "checkpointSelectionSeed": 3986762954,
+      "lagRegime": "onset",
+      "tau": 2,
+      "requestedAffectedFraction": 0.5,
+      "affectedCount": 16,
+      "realizedAffectedFraction": 0.5,
+      "onsetTime": 20,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "piecewise_random",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.4
+        },
+        {
+          "time": 7.5,
+          "u": 0.1
+        },
+        {
+          "time": 13.5,
+          "u": 0.25
+        },
+        {
+          "time": 21.5,
+          "u": 0.6
+        },
+        {
+          "time": 28,
+          "u": 0.9
+        },
+        {
+          "time": 35.5,
+          "u": 0.15
+        },
+        {
+          "time": 42,
+          "u": 0.55
+        },
+        {
+          "time": 47.5,
+          "u": 0.75
+        },
+        {
+          "time": 52,
+          "u": 0.4
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 3986762954
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 6.5,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 12.5,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 18,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 20,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 20.5,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 21,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 23,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 29,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 36.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 48.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_iid-00002",
+      "suite": "test_iid",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 2,
+      "robotCount": 16,
+      "simulationSeed": 2038811329,
+      "lagSubsetSeed": 980714084,
+      "commandScheduleSeed": 18390159,
+      "timingSeed": 42264259,
+      "parameterSamplingSeed": 4123010882,
+      "checkpointSelectionSeed": 1743033677,
+      "lagRegime": "normal",
+      "tau": 0,
+      "requestedAffectedFraction": 0,
+      "affectedCount": 0,
+      "realizedAffectedFraction": 0,
+      "onsetTime": null,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "constant",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.15
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 1743033677
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 6.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 8,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 17,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 18.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 24.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 32,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 36.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 41,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_iid-00003",
+      "suite": "test_iid",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 2.5,
+      "robotCount": 32,
+      "simulationSeed": 2542578229,
+      "lagSubsetSeed": 2929923101,
+      "commandScheduleSeed": 3565606073,
+      "timingSeed": 234703876,
+      "parameterSamplingSeed": 2824955513,
+      "checkpointSelectionSeed": 3550723441,
+      "lagRegime": "static",
+      "tau": 2.5,
+      "requestedAffectedFraction": 0.75,
+      "affectedCount": 24,
+      "realizedAffectedFraction": 0.75,
+      "onsetTime": 0,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "single_step",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.3
+        },
+        {
+          "time": 28,
+          "u": 0.7
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 3550723441
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 6.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 14,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 17,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 23,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 27,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 29,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 32,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 38,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_iid-00004",
+      "suite": "test_iid",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 3,
+      "robotCount": 16,
+      "simulationSeed": 4090755877,
+      "lagSubsetSeed": 3791738726,
+      "commandScheduleSeed": 4173325689,
+      "timingSeed": 1089179177,
+      "parameterSamplingSeed": 384951026,
+      "checkpointSelectionSeed": 2387543410,
+      "lagRegime": "onset_recovery",
+      "tau": 0.5,
+      "requestedAffectedFraction": 1,
+      "affectedCount": 16,
+      "realizedAffectedFraction": 1,
+      "onsetTime": 26,
+      "recoveryDuration": 10,
+      "recoveryTime": 36,
+      "commandHistoryFamily": "structured_multi_step",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.35
+        },
+        {
+          "time": 12,
+          "u": 1
+        },
+        {
+          "time": 24,
+          "u": 0.7
+        },
+        {
+          "time": 36,
+          "u": 0.75
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 2387543410
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 24,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 26,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 27,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 29,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 34,
+          "reason": "pre_recovery"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 36,
+          "reason": "recovery"
+        },
+        {
+          "time": 37,
+          "reason": "post_recovery_1s"
+        },
+        {
+          "time": 39,
+          "reason": "post_recovery_3s"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_width-00001",
+      "suite": "test_width",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 3.5,
+      "robotCount": 16,
+      "simulationSeed": 4145274302,
+      "lagSubsetSeed": 3294144401,
+      "commandScheduleSeed": 3904773231,
+      "timingSeed": 2119022116,
+      "parameterSamplingSeed": 3081995151,
+      "checkpointSelectionSeed": 3248512816,
+      "lagRegime": "onset",
+      "tau": 1.5,
+      "requestedAffectedFraction": 1,
+      "affectedCount": 16,
+      "realizedAffectedFraction": 1,
+      "onsetTime": 20,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "piecewise_random",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.9
+        },
+        {
+          "time": 7.5,
+          "u": 0.65
+        },
+        {
+          "time": 11.5,
+          "u": 0.45
+        },
+        {
+          "time": 18.5,
+          "u": 0.8
+        },
+        {
+          "time": 21.5,
+          "u": 0.95
+        },
+        {
+          "time": 27.5,
+          "u": 0.35
+        },
+        {
+          "time": 33,
+          "u": 0.5
+        },
+        {
+          "time": 38.5,
+          "u": 0.25
+        },
+        {
+          "time": 42.5,
+          "u": 0.5
+        },
+        {
+          "time": 50,
+          "u": 0.75
+        },
+        {
+          "time": 56,
+          "u": 0.15
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 3248512816
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 17.5,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 18,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 19.5,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 20,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 21,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 22.5,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 23,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 39.5,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 41,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_width-00002",
+      "suite": "test_width",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 4,
+      "robotCount": 32,
+      "simulationSeed": 591258439,
+      "lagSubsetSeed": 1359847790,
+      "commandScheduleSeed": 1592961364,
+      "timingSeed": 2422160981,
+      "parameterSamplingSeed": 2507345132,
+      "checkpointSelectionSeed": 2853070568,
+      "lagRegime": "normal",
+      "tau": 0,
+      "requestedAffectedFraction": 0,
+      "affectedCount": 0,
+      "realizedAffectedFraction": 0,
+      "onsetTime": null,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "constant",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.15
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 2853070568
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 9.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 14,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 17,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 18.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 24.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 26,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 44,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 48.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_width-00003",
+      "suite": "test_width",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 1.25,
+      "robotCount": 16,
+      "simulationSeed": 416909423,
+      "lagSubsetSeed": 403338272,
+      "commandScheduleSeed": 1553647911,
+      "timingSeed": 1489943766,
+      "parameterSamplingSeed": 4183366100,
+      "checkpointSelectionSeed": 2632819177,
+      "lagRegime": "static",
+      "tau": 2,
+      "requestedAffectedFraction": 0.25,
+      "affectedCount": 4,
+      "realizedAffectedFraction": 0.25,
+      "onsetTime": 0,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "single_step",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.1
+        },
+        {
+          "time": 34,
+          "u": 0.85
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 2632819177
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 8,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 9.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 15.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 18.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 33,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 35,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 44,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 47,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 48.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_width-00004",
+      "suite": "test_width",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 1.75,
+      "robotCount": 32,
+      "simulationSeed": 2970408047,
+      "lagSubsetSeed": 2720845007,
+      "commandScheduleSeed": 1950039340,
+      "timingSeed": 2931069398,
+      "parameterSamplingSeed": 691956324,
+      "checkpointSelectionSeed": 3224196028,
+      "lagRegime": "onset_recovery",
+      "tau": 2.5,
+      "requestedAffectedFraction": 0.5,
+      "affectedCount": 16,
+      "realizedAffectedFraction": 0.5,
+      "onsetTime": 26,
+      "recoveryDuration": 5,
+      "recoveryTime": 31,
+      "commandHistoryFamily": "structured_multi_step",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.2
+        },
+        {
+          "time": 12,
+          "u": 0.85
+        },
+        {
+          "time": 24,
+          "u": 0.4
+        },
+        {
+          "time": 36,
+          "u": 1
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 3224196028
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 11,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 24,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 26,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 27,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 29,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 31,
+          "reason": "recovery"
+        },
+        {
+          "time": 32,
+          "reason": "post_recovery_1s"
+        },
+        {
+          "time": 34,
+          "reason": "post_recovery_3s"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_lag_magnitude-00001",
+      "suite": "test_lag_magnitude",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 1.5,
+      "robotCount": 32,
+      "simulationSeed": 645726849,
+      "lagSubsetSeed": 1992419379,
+      "commandScheduleSeed": 3014263719,
+      "timingSeed": 3426741135,
+      "parameterSamplingSeed": 3140916266,
+      "checkpointSelectionSeed": 294191254,
+      "lagRegime": "onset",
+      "tau": 3,
+      "requestedAffectedFraction": 1,
+      "affectedCount": 32,
+      "realizedAffectedFraction": 1,
+      "onsetTime": 26,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "piecewise_random",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 1
+        },
+        {
+          "time": 7,
+          "u": 0.6
+        },
+        {
+          "time": 10.5,
+          "u": 0.45
+        },
+        {
+          "time": 14,
+          "u": 0.75
+        },
+        {
+          "time": 20.5,
+          "u": 0.3
+        },
+        {
+          "time": 24.5,
+          "u": 1
+        },
+        {
+          "time": 28.5,
+          "u": 0.35
+        },
+        {
+          "time": 35.5,
+          "u": 0.9
+        },
+        {
+          "time": 39,
+          "u": 0.1
+        },
+        {
+          "time": 46,
+          "u": 1
+        },
+        {
+          "time": 50.5,
+          "u": 0.5
+        },
+        {
+          "time": 54,
+          "u": 0.75
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 294191254
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 19.5,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 21.5,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 24,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 25.5,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 26,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 27,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 29,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 34.5,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_lag_magnitude-00002",
+      "suite": "test_lag_magnitude",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 2,
+      "robotCount": 16,
+      "simulationSeed": 3612605747,
+      "lagSubsetSeed": 2677060767,
+      "commandScheduleSeed": 2670533956,
+      "timingSeed": 3028769574,
+      "parameterSamplingSeed": 4015087618,
+      "checkpointSelectionSeed": 4160206646,
+      "lagRegime": "onset_recovery",
+      "tau": 0.25,
+      "requestedAffectedFraction": 0.25,
+      "affectedCount": 4,
+      "realizedAffectedFraction": 0.25,
+      "onsetTime": 8,
+      "recoveryDuration": 15,
+      "recoveryTime": 23,
+      "commandHistoryFamily": "constant",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.15
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 4160206646
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 6,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 8,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 9,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 11,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 21,
+          "reason": "pre_recovery"
+        },
+        {
+          "time": 23,
+          "reason": "recovery"
+        },
+        {
+          "time": 24,
+          "reason": "post_recovery_1s"
+        },
+        {
+          "time": 26,
+          "reason": "post_recovery_3s"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_lag_magnitude-00003",
+      "suite": "test_lag_magnitude",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 2.5,
+      "robotCount": 32,
+      "simulationSeed": 3555294863,
+      "lagSubsetSeed": 971488102,
+      "commandScheduleSeed": 4080685609,
+      "timingSeed": 3178668630,
+      "parameterSamplingSeed": 130068156,
+      "checkpointSelectionSeed": 304671921,
+      "lagRegime": "static",
+      "tau": 0.75,
+      "requestedAffectedFraction": 0.5,
+      "affectedCount": 16,
+      "realizedAffectedFraction": 0.5,
+      "onsetTime": 0,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "single_step",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.35
+        },
+        {
+          "time": 16,
+          "u": 0.95
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 304671921
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 14,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 15,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 17,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 29,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 30.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 32,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 36.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 44,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_lag_magnitude-00004",
+      "suite": "test_lag_magnitude",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 3,
+      "robotCount": 16,
+      "simulationSeed": 2338534969,
+      "lagSubsetSeed": 1297716642,
+      "commandScheduleSeed": 874603042,
+      "timingSeed": 2545171734,
+      "parameterSamplingSeed": 2795577656,
+      "checkpointSelectionSeed": 851944898,
+      "lagRegime": "onset",
+      "tau": 1.25,
+      "requestedAffectedFraction": 0.75,
+      "affectedCount": 12,
+      "realizedAffectedFraction": 0.75,
+      "onsetTime": 14,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "structured_multi_step",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.1
+        },
+        {
+          "time": 12,
+          "u": 0.85
+        },
+        {
+          "time": 24,
+          "u": 0.6
+        },
+        {
+          "time": 36,
+          "u": 0.9
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 851944898
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 11,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 12,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 14,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 15,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 17,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 18.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 23,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 25,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 35,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_lag_fraction-00001",
+      "suite": "test_lag_fraction",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 2.5,
+      "robotCount": 16,
+      "simulationSeed": 2232918173,
+      "lagSubsetSeed": 2831187263,
+      "commandScheduleSeed": 2604057863,
+      "timingSeed": 1429104324,
+      "parameterSamplingSeed": 1095277316,
+      "checkpointSelectionSeed": 2262162522,
+      "lagRegime": "onset",
+      "tau": 1.5,
+      "requestedAffectedFraction": 0.625,
+      "affectedCount": 10,
+      "realizedAffectedFraction": 0.625,
+      "onsetTime": 26,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "piecewise_random",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.95
+        },
+        {
+          "time": 3.5,
+          "u": 0.45
+        },
+        {
+          "time": 8,
+          "u": 0.7
+        },
+        {
+          "time": 11.5,
+          "u": 0.25
+        },
+        {
+          "time": 16,
+          "u": 0.6
+        },
+        {
+          "time": 24,
+          "u": 0.45
+        },
+        {
+          "time": 29,
+          "u": 0.15
+        },
+        {
+          "time": 36.5,
+          "u": 1
+        },
+        {
+          "time": 43,
+          "u": 0.45
+        },
+        {
+          "time": 48,
+          "u": 0.8
+        },
+        {
+          "time": 52,
+          "u": 1
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 2262162522
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 10.5,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 15,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 24,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 26,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 27,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 29,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 30,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 44,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_lag_fraction-00002",
+      "suite": "test_lag_fraction",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 3,
+      "robotCount": 32,
+      "simulationSeed": 1773891696,
+      "lagSubsetSeed": 2938553636,
+      "commandScheduleSeed": 3948093007,
+      "timingSeed": 3159188129,
+      "parameterSamplingSeed": 2204603882,
+      "checkpointSelectionSeed": 3155563844,
+      "lagRegime": "onset_recovery",
+      "tau": 2,
+      "requestedAffectedFraction": 0.875,
+      "affectedCount": 28,
+      "realizedAffectedFraction": 0.875,
+      "onsetTime": 8,
+      "recoveryDuration": 5,
+      "recoveryTime": 13,
+      "commandHistoryFamily": "constant",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.15
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 3155563844
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 6,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 8,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 9,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 11,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 13,
+          "reason": "recovery"
+        },
+        {
+          "time": 14,
+          "reason": "post_recovery_1s"
+        },
+        {
+          "time": 16,
+          "reason": "post_recovery_3s"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 21.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_lag_fraction-00003",
+      "suite": "test_lag_fraction",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 1.5,
+      "robotCount": 16,
+      "simulationSeed": 2940489998,
+      "lagSubsetSeed": 35679805,
+      "commandScheduleSeed": 1036646926,
+      "timingSeed": 1701224986,
+      "parameterSamplingSeed": 4073430449,
+      "checkpointSelectionSeed": 2091068155,
+      "lagRegime": "static",
+      "tau": 2.5,
+      "requestedAffectedFraction": 0.125,
+      "affectedCount": 2,
+      "realizedAffectedFraction": 0.125,
+      "onsetTime": 0,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "single_step",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.1
+        },
+        {
+          "time": 34,
+          "u": 0.7
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 2091068155
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 6.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 9.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 14,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 18.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 21.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 30.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 33,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 35,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 41,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_lag_fraction-00004",
+      "suite": "test_lag_fraction",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 2,
+      "robotCount": 32,
+      "simulationSeed": 3005691912,
+      "lagSubsetSeed": 2318819118,
+      "commandScheduleSeed": 1163310450,
+      "timingSeed": 1945476250,
+      "parameterSamplingSeed": 3848518481,
+      "checkpointSelectionSeed": 4029120502,
+      "lagRegime": "onset",
+      "tau": 0.5,
+      "requestedAffectedFraction": 0.375,
+      "affectedCount": 12,
+      "realizedAffectedFraction": 0.375,
+      "onsetTime": 14,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "structured_multi_step",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.3
+        },
+        {
+          "time": 12,
+          "u": 0.8
+        },
+        {
+          "time": 24,
+          "u": 0.45
+        },
+        {
+          "time": 36,
+          "u": 0.8
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 4029120502
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 11,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 12,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 13,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 14,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 15,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 17,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 23,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 37,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_timing-00001",
+      "suite": "test_timing",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 2.5,
+      "robotCount": 32,
+      "simulationSeed": 3859077932,
+      "lagSubsetSeed": 586794469,
+      "commandScheduleSeed": 3366700663,
+      "timingSeed": 2814033566,
+      "parameterSamplingSeed": 3563317518,
+      "checkpointSelectionSeed": 646820709,
+      "lagRegime": "onset",
+      "tau": 0.5,
+      "requestedAffectedFraction": 0.75,
+      "affectedCount": 24,
+      "realizedAffectedFraction": 0.75,
+      "onsetTime": 11,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "piecewise_random",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.95
+        },
+        {
+          "time": 3,
+          "u": 0.7
+        },
+        {
+          "time": 8.5,
+          "u": 0.15
+        },
+        {
+          "time": 14,
+          "u": 0.5
+        },
+        {
+          "time": 18,
+          "u": 0.25
+        },
+        {
+          "time": 24,
+          "u": 0.1
+        },
+        {
+          "time": 27.5,
+          "u": 0.35
+        },
+        {
+          "time": 35.5,
+          "u": 0.65
+        },
+        {
+          "time": 42,
+          "u": 0.25
+        },
+        {
+          "time": 49.5,
+          "u": 0.4
+        },
+        {
+          "time": 57.5,
+          "u": 0.25
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 646820709
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 7.5,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 9,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 11,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 12,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 13,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 14,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 19,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 41,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_timing-00002",
+      "suite": "test_timing",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 3,
+      "robotCount": 16,
+      "simulationSeed": 2098227480,
+      "lagSubsetSeed": 1847358920,
+      "commandScheduleSeed": 3564105882,
+      "timingSeed": 3412796789,
+      "parameterSamplingSeed": 3553154480,
+      "checkpointSelectionSeed": 4180078532,
+      "lagRegime": "onset_recovery",
+      "tau": 1,
+      "requestedAffectedFraction": 1,
+      "affectedCount": 16,
+      "realizedAffectedFraction": 1,
+      "onsetTime": 17,
+      "recoveryDuration": 12.5,
+      "recoveryTime": 29.5,
+      "commandHistoryFamily": "constant",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.15
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 4180078532
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 15,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 17,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 18,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 20,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 27.5,
+          "reason": "pre_recovery"
+        },
+        {
+          "time": 29.5,
+          "reason": "recovery"
+        },
+        {
+          "time": 30.5,
+          "reason": "post_recovery_1s"
+        },
+        {
+          "time": 32.5,
+          "reason": "post_recovery_3s"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 36.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 39.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_timing-00003",
+      "suite": "test_timing",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 1.5,
+      "robotCount": 32,
+      "simulationSeed": 3541618042,
+      "lagSubsetSeed": 1016934617,
+      "commandScheduleSeed": 2634010542,
+      "timingSeed": 372889768,
+      "parameterSamplingSeed": 2146233918,
+      "checkpointSelectionSeed": 329820129,
+      "lagRegime": "onset",
+      "tau": 1.5,
+      "requestedAffectedFraction": 0.25,
+      "affectedCount": 8,
+      "realizedAffectedFraction": 0.25,
+      "onsetTime": 23,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "single_step",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.15
+        },
+        {
+          "time": 34,
+          "u": 0.8
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 329820129
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 18.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 21,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 23,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 24,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 26,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 29,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 33,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 35,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 38,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_timing-00004",
+      "suite": "test_timing",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 2,
+      "robotCount": 16,
+      "simulationSeed": 181858976,
+      "lagSubsetSeed": 394026237,
+      "commandScheduleSeed": 4242767347,
+      "timingSeed": 3590367919,
+      "parameterSamplingSeed": 3654971240,
+      "checkpointSelectionSeed": 4236635370,
+      "lagRegime": "onset_recovery",
+      "tau": 2,
+      "requestedAffectedFraction": 0.5,
+      "affectedCount": 8,
+      "realizedAffectedFraction": 0.5,
+      "onsetTime": 11,
+      "recoveryDuration": 7.5,
+      "recoveryTime": 18.5,
+      "commandHistoryFamily": "structured_multi_step",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.15
+        },
+        {
+          "time": 12,
+          "u": 1
+        },
+        {
+          "time": 24,
+          "u": 0.5
+        },
+        {
+          "time": 36,
+          "u": 0.75
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 4236635370
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 9,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 11,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 12,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 14,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 16.5,
+          "reason": "pre_recovery"
+        },
+        {
+          "time": 18.5,
+          "reason": "recovery"
+        },
+        {
+          "time": 19.5,
+          "reason": "post_recovery_1s"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 21.5,
+          "reason": "post_recovery_3s"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_size_transfer-00001",
+      "suite": "test_size_transfer",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 3,
+      "robotCount": 24,
+      "simulationSeed": 2799668165,
+      "lagSubsetSeed": 3566909466,
+      "commandScheduleSeed": 1431213957,
+      "timingSeed": 1011935491,
+      "parameterSamplingSeed": 607332249,
+      "checkpointSelectionSeed": 839751306,
+      "lagRegime": "onset",
+      "tau": 2.5,
+      "requestedAffectedFraction": 0.5,
+      "affectedCount": 12,
+      "realizedAffectedFraction": 0.5,
+      "onsetTime": 8,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "piecewise_random",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.6
+        },
+        {
+          "time": 5,
+          "u": 0.45
+        },
+        {
+          "time": 12.5,
+          "u": 0.3
+        },
+        {
+          "time": 20,
+          "u": 0.45
+        },
+        {
+          "time": 26,
+          "u": 0.6
+        },
+        {
+          "time": 29,
+          "u": 0.85
+        },
+        {
+          "time": 32,
+          "u": 0.5
+        },
+        {
+          "time": 40,
+          "u": 0.3
+        },
+        {
+          "time": 47,
+          "u": 0.9
+        },
+        {
+          "time": 52,
+          "u": 0.35
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 839751306
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 6,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 8,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 9,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 11,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 19,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 31,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 33,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 44,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_size_transfer-00002",
+      "suite": "test_size_transfer",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 1.5,
+      "robotCount": 48,
+      "simulationSeed": 2913275481,
+      "lagSubsetSeed": 1002110040,
+      "commandScheduleSeed": 1875684258,
+      "timingSeed": 1601682906,
+      "parameterSamplingSeed": 4176295035,
+      "checkpointSelectionSeed": 363063967,
+      "lagRegime": "normal",
+      "tau": 0,
+      "requestedAffectedFraction": 0,
+      "affectedCount": 0,
+      "realizedAffectedFraction": 0,
+      "onsetTime": null,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "constant",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.15
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 363063967
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 11,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 14,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 17,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 18.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 29,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 30.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 32,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 39.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_size_transfer-00003",
+      "suite": "test_size_transfer",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 2,
+      "robotCount": 8,
+      "simulationSeed": 1837747801,
+      "lagSubsetSeed": 968979119,
+      "commandScheduleSeed": 4005224507,
+      "timingSeed": 3403215824,
+      "parameterSamplingSeed": 910936803,
+      "checkpointSelectionSeed": 2778083723,
+      "lagRegime": "static",
+      "tau": 0.5,
+      "requestedAffectedFraction": 0.75,
+      "affectedCount": 6,
+      "realizedAffectedFraction": 0.75,
+      "onsetTime": 0,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "single_step",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.35
+        },
+        {
+          "time": 10,
+          "u": 0.9
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 2778083723
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 8,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 9,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 9.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 11,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 15.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 21.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 41,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 47,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_size_transfer-00004",
+      "suite": "test_size_transfer",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 2.5,
+      "robotCount": 24,
+      "simulationSeed": 3719391988,
+      "lagSubsetSeed": 872506426,
+      "commandScheduleSeed": 1465963049,
+      "timingSeed": 610755788,
+      "parameterSamplingSeed": 2599828900,
+      "checkpointSelectionSeed": 1085655808,
+      "lagRegime": "onset_recovery",
+      "tau": 1,
+      "requestedAffectedFraction": 1,
+      "affectedCount": 24,
+      "realizedAffectedFraction": 1,
+      "onsetTime": 14,
+      "recoveryDuration": 15,
+      "recoveryTime": 29,
+      "commandHistoryFamily": "structured_multi_step",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.35
+        },
+        {
+          "time": 12,
+          "u": 1
+        },
+        {
+          "time": 24,
+          "u": 0.45
+        },
+        {
+          "time": 36,
+          "u": 0.8
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 1085655808
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 12,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 14,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 15,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 17,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 27,
+          "reason": "pre_recovery"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 29,
+          "reason": "recovery"
+        },
+        {
+          "time": 30,
+          "reason": "post_recovery_1s"
+        },
+        {
+          "time": 32,
+          "reason": "post_recovery_3s"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_combined-00001",
+      "suite": "test_combined",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 1.75,
+      "robotCount": 24,
+      "simulationSeed": 3699740723,
+      "lagSubsetSeed": 3041884592,
+      "commandScheduleSeed": 2248761813,
+      "timingSeed": 4259177805,
+      "parameterSamplingSeed": 701398664,
+      "checkpointSelectionSeed": 762708658,
+      "lagRegime": "onset",
+      "tau": 0.25,
+      "requestedAffectedFraction": 0.375,
+      "affectedCount": 9,
+      "realizedAffectedFraction": 0.375,
+      "onsetTime": 11,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "piecewise_random",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.7
+        },
+        {
+          "time": 7.5,
+          "u": 0.1
+        },
+        {
+          "time": 13,
+          "u": 0.25
+        },
+        {
+          "time": 20.5,
+          "u": 0.65
+        },
+        {
+          "time": 27,
+          "u": 0.8
+        },
+        {
+          "time": 35,
+          "u": 0.2
+        },
+        {
+          "time": 39.5,
+          "u": 0.85
+        },
+        {
+          "time": 42.5,
+          "u": 0.45
+        },
+        {
+          "time": 46.5,
+          "u": 0.3
+        },
+        {
+          "time": 51,
+          "u": 0.9
+        },
+        {
+          "time": 57.5,
+          "u": 0.4
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 762708658
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 6.5,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 9,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 11,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 12,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 14,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 21.5,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 26,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 28,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_combined-00002",
+      "suite": "test_combined",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 2.25,
+      "robotCount": 48,
+      "simulationSeed": 468002572,
+      "lagSubsetSeed": 607890946,
+      "commandScheduleSeed": 3546737023,
+      "timingSeed": 3209471032,
+      "parameterSamplingSeed": 91602761,
+      "checkpointSelectionSeed": 3643963438,
+      "lagRegime": "onset_recovery",
+      "tau": 0.75,
+      "requestedAffectedFraction": 0.625,
+      "affectedCount": 30,
+      "realizedAffectedFraction": 0.625,
+      "onsetTime": 17,
+      "recoveryDuration": 7.5,
+      "recoveryTime": 24.5,
+      "commandHistoryFamily": "constant",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.15
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 3643963438
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 11,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 15,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 17,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 18,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 18.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 20,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 22.5,
+          "reason": "pre_recovery"
+        },
+        {
+          "time": 24.5,
+          "reason": "recovery"
+        },
+        {
+          "time": 25.5,
+          "reason": "post_recovery_1s"
+        },
+        {
+          "time": 27.5,
+          "reason": "post_recovery_3s"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_combined-00003",
+      "suite": "test_combined",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 2.75,
+      "robotCount": 8,
+      "simulationSeed": 577094311,
+      "lagSubsetSeed": 3916749805,
+      "commandScheduleSeed": 1291664210,
+      "timingSeed": 564294788,
+      "parameterSamplingSeed": 4115119176,
+      "checkpointSelectionSeed": 1543435350,
+      "lagRegime": "static",
+      "tau": 1.25,
+      "requestedAffectedFraction": 0.875,
+      "affectedCount": 7,
+      "realizedAffectedFraction": 0.875,
+      "onsetTime": 0,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "single_step",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.35
+        },
+        {
+          "time": 34,
+          "u": 0.75
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 1543435350
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 14,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 21.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 29,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 32,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 33,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 33.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 35,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 44,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 48.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_combined-00004",
+      "suite": "test_combined",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 3.5,
+      "robotCount": 24,
+      "simulationSeed": 152534975,
+      "lagSubsetSeed": 1234668130,
+      "commandScheduleSeed": 4199227676,
+      "timingSeed": 3888751978,
+      "parameterSamplingSeed": 3051813644,
+      "checkpointSelectionSeed": 1818054642,
+      "lagRegime": "onset",
+      "tau": 1.75,
+      "requestedAffectedFraction": 0.125,
+      "affectedCount": 3,
+      "realizedAffectedFraction": 0.125,
+      "onsetTime": 23,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "structured_multi_step",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.15
+        },
+        {
+          "time": 12,
+          "u": 0.9
+        },
+        {
+          "time": 24,
+          "u": 0.55
+        },
+        {
+          "time": 36,
+          "u": 0.8
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 1818054642
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 9.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 11,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 21,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 23,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 24,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 25,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 26,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 35,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 37,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_extreme_stress-00001",
+      "suite": "test_extreme_stress",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 1,
+      "robotCount": 16,
+      "simulationSeed": 1652252644,
+      "lagSubsetSeed": 1296402750,
+      "commandScheduleSeed": 3070974526,
+      "timingSeed": 736978980,
+      "parameterSamplingSeed": 3566453884,
+      "checkpointSelectionSeed": 4046210836,
+      "lagRegime": "onset",
+      "tau": 2.5,
+      "requestedAffectedFraction": 1,
+      "affectedCount": 16,
+      "realizedAffectedFraction": 1,
+      "onsetTime": 14,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "piecewise_random",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.25
+        },
+        {
+          "time": 5.5,
+          "u": 1
+        },
+        {
+          "time": 9,
+          "u": 0.45
+        },
+        {
+          "time": 13,
+          "u": 0.3
+        },
+        {
+          "time": 18.5,
+          "u": 0.7
+        },
+        {
+          "time": 26,
+          "u": 0.45
+        },
+        {
+          "time": 33,
+          "u": 0.15
+        },
+        {
+          "time": 37,
+          "u": 0.95
+        },
+        {
+          "time": 44,
+          "u": 0.15
+        },
+        {
+          "time": 49.5,
+          "u": 0.35
+        },
+        {
+          "time": 53.5,
+          "u": 0.65
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 4046210836
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 12,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 14,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 15,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 17,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 17.5,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 27,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 38,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 48.5,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_extreme_stress-00002",
+      "suite": "test_extreme_stress",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 0.75,
+      "robotCount": 32,
+      "simulationSeed": 3812549725,
+      "lagSubsetSeed": 311574398,
+      "commandScheduleSeed": 3278348555,
+      "timingSeed": 471053336,
+      "parameterSamplingSeed": 3373256685,
+      "checkpointSelectionSeed": 1693509219,
+      "lagRegime": "onset_recovery",
+      "tau": 3,
+      "requestedAffectedFraction": 0.25,
+      "affectedCount": 8,
+      "realizedAffectedFraction": 0.25,
+      "onsetTime": 20,
+      "recoveryDuration": 5,
+      "recoveryTime": 25,
+      "commandHistoryFamily": "constant",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.15
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 1693509219
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 18,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 18.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 20,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 21,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 23,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 25,
+          "reason": "recovery"
+        },
+        {
+          "time": 26,
+          "reason": "post_recovery_1s"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 28,
+          "reason": "post_recovery_3s"
+        },
+        {
+          "time": 35,
+          "reason": "regular"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 48.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_extreme_stress-00003",
+      "suite": "test_extreme_stress",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 1,
+      "robotCount": 16,
+      "simulationSeed": 1640175632,
+      "lagSubsetSeed": 2664677161,
+      "commandScheduleSeed": 2360900977,
+      "timingSeed": 3957439303,
+      "parameterSamplingSeed": 1284218153,
+      "checkpointSelectionSeed": 3503028758,
+      "lagRegime": "static",
+      "tau": 2.5,
+      "requestedAffectedFraction": 0.5,
+      "affectedCount": 8,
+      "realizedAffectedFraction": 0.5,
+      "onsetTime": 0,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "single_step",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.2
+        },
+        {
+          "time": 34,
+          "u": 0.8
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 3503028758
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 9.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 14,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 15.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 18.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 26,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 33,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 35,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 39.5,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 41,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    },
+    {
+      "sourceEpisodeId": "test_extreme_stress-00004",
+      "suite": "test_extreme_stress",
+      "split": "test",
+      "layoutId": "bottleneck-v1",
+      "width": 0.75,
+      "robotCount": 32,
+      "simulationSeed": 1358363586,
+      "lagSubsetSeed": 3948916625,
+      "commandScheduleSeed": 3540995122,
+      "timingSeed": 2648943513,
+      "parameterSamplingSeed": 2903021736,
+      "checkpointSelectionSeed": 921648524,
+      "lagRegime": "onset",
+      "tau": 3,
+      "requestedAffectedFraction": 0.75,
+      "affectedCount": 24,
+      "realizedAffectedFraction": 0.75,
+      "onsetTime": 26,
+      "recoveryDuration": null,
+      "recoveryTime": null,
+      "commandHistoryFamily": "structured_multi_step",
+      "commandSchedule": [
+        {
+          "time": 0,
+          "u": 0.3
+        },
+        {
+          "time": 12,
+          "u": 0.9
+        },
+        {
+          "time": 24,
+          "u": 0.45
+        },
+        {
+          "time": 36,
+          "u": 0.85
+        }
+      ],
+      "sourceDurationSeconds": 60,
+      "checkpointSelection": {
+        "algorithm": "event-priority-regular-fill-v1",
+        "maxCheckpoints": 15,
+        "seed": 921648524
+      },
+      "plannedCheckpoints": [
+        {
+          "time": 5,
+          "reason": "regular"
+        },
+        {
+          "time": 11,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 12.5,
+          "reason": "regular"
+        },
+        {
+          "time": 13,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 20,
+          "reason": "regular"
+        },
+        {
+          "time": 24,
+          "reason": "pre_lag_onset"
+        },
+        {
+          "time": 25,
+          "reason": "post_command_switch"
+        },
+        {
+          "time": 26,
+          "reason": "lag_onset"
+        },
+        {
+          "time": 27,
+          "reason": "post_lag_onset_1s"
+        },
+        {
+          "time": 27.5,
+          "reason": "regular"
+        },
+        {
+          "time": 29,
+          "reason": "post_lag_onset_3s"
+        },
+        {
+          "time": 35,
+          "reason": "pre_command_switch"
+        },
+        {
+          "time": 41,
+          "reason": "regular_fill"
+        },
+        {
+          "time": 42.5,
+          "reason": "regular"
+        },
+        {
+          "time": 50,
+          "reason": "regular"
+        }
+      ]
+    }
+  ],
+  "manifestHash": "ec7b8fe6b152ebabe676ef9d17efc21ffbb108044aab1d36cfebff2d62863146"
+}

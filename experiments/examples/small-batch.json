@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "batchId": "example-small-batch",
+  "outputDirectory": "../../results",
+  "description": "EXAMPLE ONLY — a small 2 x 2 x 2 Cartesian product, not a Gate 1 protocol.",
+  "defaults": {
+    "scenario": "builtin-open-field",
+    "durationLimit": 3,
+    "responseLag": {
+      "enabled": false,
+      "nominalLag": 0,
+      "degradedLag": 0,
+      "affectedFraction": 0,
+      "changeTime": 0
+    }
+  },
+  "matrix": {
+    "seeds": [11, 12],
+    "robotCounts": [16, 24],
+    "sharedCommands": [0.5, 1.0]
+  }
+}

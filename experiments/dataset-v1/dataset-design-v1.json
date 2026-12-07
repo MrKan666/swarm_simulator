@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "datasetId": "dataset-v1",
+  "designSeed": 20261002,
+  "layoutId": "bottleneck-v1",
+  "sourceDurationSeconds": 60,
+  "fixedTimeStep": 0.1,
+  "metricsSamplingHz": 10,
+  "maxCheckpointsPerEpisode": 15,
+  "candidateCommandsHundredths": [10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100],
+  "horizonsSeconds": [0.5, 1, 2, 3, 5],
+  "suiteAllocation": {
+    "core_train": 9000,
+    "validation": 1500,
+    "test_iid": 750,
+    "test_width": 600,
+    "test_lag_magnitude": 600,
+    "test_lag_fraction": 600,
+    "test_timing": 600,
+    "test_size_transfer": 600,
+    "test_combined": 600,
+    "test_extreme_stress": 150
+  },
+  "support": {
+    "masterRobotCounts": [8, 16, 24, 32, 48],
+    "trainRobotCounts": [16, 32],
+    "transferRobotCounts": [8, 24, 48],
+    "trainWidths": [1.5, 2, 2.5, 3],
+    "heldOutWidths": [1.25, 1.75, 2.25, 2.75, 3.5, 4],
+    "extremeWidths": [0.75, 1],
+    "masterTau": [0, 0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, 2.25, 2.5, 2.75, 3],
+    "trainTau": [0, 0.5, 1, 1.5, 2, 2.5],
+    "trainDegradedTau": [0.5, 1, 1.5, 2, 2.5],
+    "heldOutTau": [0.25, 0.75, 1.25, 1.75, 2.25, 2.75, 3],
+    "masterFractions": [0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875, 1],
+    "trainFractions": [0.25, 0.5, 0.75, 1],
+    "heldOutFractions": [0.125, 0.375, 0.625, 0.875],
+    "trainOnsetTimes": [8, 14, 20, 26],
+    "heldOutOnsetTimes": [11, 17, 23],
+    "trainRecoveryDurations": [5, 10, 15],
+    "heldOutRecoveryDurations": [7.5, 12.5]
+  },
+  "regimeDistribution": {
+    "general": { "normal": 5, "static": 5, "onset": 6, "onset_recovery": 4 },
+    "shift": { "static": 1, "onset": 1, "onset_recovery": 1 },
+    "timing": { "onset": 1, "onset_recovery": 1 }
+  },
+  "commandHistoryDistribution": { "constant": 4, "single_step": 4, "piecewise_random": 8, "structured_multi_step": 4 },
+  "checkpointSelection": {
+    "regularAnchorsSeconds": [5, 12.5, 20, 27.5, 35, 42.5, 50],
+    "lagOffsetsSeconds": [-2, 0, 1, 3],
+    "commandOffsetsSeconds": [-1, 1],
+    "maxEventCentered": 8,
+    "fallbackRegularStart": 5,
+    "fallbackRegularEnd": 50,
+    "fallbackRegularStep": 1.5
+  }
+}

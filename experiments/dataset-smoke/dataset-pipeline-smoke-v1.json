@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "id": "dataset-pipeline-smoke-v1",
+  "description": "Pipeline validation only; not a training dataset or Gate 1B experiment.",
+  "checkpointTimes": [5, 10, 15, 20, 25],
+  "historyWindowSeconds": 3,
+  "candidateCommands": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
+  "horizonsSeconds": [1, 3],
+  "sourceEpisodes": [
+    { "sourceEpisodeId": "source-001", "width": 1.5, "robotCount": 16, "lagRegime": "L0_NORMAL", "seed": 201, "sourceCommand": 0.4 },
+    { "sourceEpisodeId": "source-002", "width": 1.5, "robotCount": 32, "lagRegime": "L1_MODERATE", "seed": 202, "sourceCommand": 0.7 },
+    { "sourceEpisodeId": "source-003", "width": 1.5, "robotCount": 16, "lagRegime": "L2_STRONG", "seed": 203, "sourceCommand": 1.0 },
+    { "sourceEpisodeId": "source-004", "width": 2.0, "robotCount": 32, "lagRegime": "L0_NORMAL", "seed": 204, "sourceCommand": 0.7 },
+    { "sourceEpisodeId": "source-005", "width": 2.0, "robotCount": 16, "lagRegime": "L1_MODERATE", "seed": 205, "sourceCommand": 1.0 },
+    { "sourceEpisodeId": "source-006", "width": 2.0, "robotCount": 32, "lagRegime": "L2_STRONG", "seed": 206, "sourceCommand": 0.4 },
+    { "sourceEpisodeId": "source-007", "width": 3.0, "robotCount": 16, "lagRegime": "L0_NORMAL", "seed": 207, "sourceCommand": 1.0 },
+    { "sourceEpisodeId": "source-008", "width": 3.0, "robotCount": 32, "lagRegime": "L1_MODERATE", "seed": 208, "sourceCommand": 0.4 },
+    { "sourceEpisodeId": "source-009", "width": 3.0, "robotCount": 16, "lagRegime": "L2_STRONG", "seed": 209, "sourceCommand": 0.7 },
+    { "sourceEpisodeId": "source-010", "width": 2.0, "robotCount": 32, "lagRegime": "L1_MODERATE", "seed": 210, "sourceCommand": 0.7 }
+  ]
+}
